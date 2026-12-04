@@ -99,14 +99,6 @@ Calculem Completa menos cada ablação a partir das frações e arredondem apena
 | academico | Completa − Sem especificação | [valor] | [valor] | [valor] | [motivo ou não se aplica] |
 | academico | Completa − Sem análise | [valor] | [valor] | [valor] | [motivo ou não se aplica] |
 
-## Referência externa com EvoSuite
-
-| Funcionalidade | Linhas cobertas/total | Ramos cobertos/total | KILLED/total | Evidência ou motivo de ND | Comparação com a LLM |
-|---|---|---|---|---|---|
-| aluguel | [valor] | [valor] | [valor] | [referência] | [análise] |
-| poquer | [valor] | [valor] | [valor] | [referência] | [análise] |
-| academico | [valor] | [valor] | [valor] | [referência] | [análise] |
-
 ## Discussão
 
 Para cada funcionalidade, citem IDs dos casos, métodos JUnit ou trechos das evidências. Comparem as quatro suítes lado a lado e expliquem as diferenças e o efeito da análise do grupo. Expliquem os test smells mais relevantes com exemplos das suítes. Identifiquem regras omitidas, redundâncias ou oráculos fracos quando observados e indiquem como revisariam os testes.
